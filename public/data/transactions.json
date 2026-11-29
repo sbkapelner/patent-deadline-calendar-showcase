@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-11-28T18:15:36.920Z",
+  "generated_at": "2026-11-29T18:42:01.071Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -2015,14 +2015,19 @@
       "application_number": "17867470",
       "title": "STACKABLE CORNHOLE GAME BOARD",
       "filing_date": "2022-07-18",
-      "status": "On Appeal -- Awaiting Decision by the Board of Appeals",
-      "status_date": "2026-04-29",
+      "status": "Board of Appeals Decision Rendered",
+      "status_date": "2026-11-27",
       "patent_number": "",
       "inventor_list": "Jonathan Shawn Carlay",
       "examiner": "VANDERVEEN, JEFFREY S",
       "art_unit": "3711",
       "docket_number": "392102.00002",
       "transactions": [
+        {
+          "event_code": "APDA",
+          "description": "PTAB Decision - Examiner Affirmed",
+          "event_date": "2026-11-27"
+        },
         {
           "event_code": "EML_NTR",
           "description": "Email Notification",
