@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-03T12:38:04.682Z",
+  "generated_at": "2026-12-04T19:04:02.884Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -2876,6 +2876,11 @@
       "art_unit": "1754",
       "docket_number": "A0001637US02DIV",
       "transactions": [
+        {
+          "event_code": "PGM/",
+          "description": "Recordation of Patent Grant Mailed",
+          "event_date": "2026-11-17"
+        },
         {
           "event_code": "EML_NTR",
           "description": "Email Notification",
