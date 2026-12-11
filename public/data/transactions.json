@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-10T00:54:58.747Z",
+  "generated_at": "2026-12-11T03:28:03.680Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -6510,7 +6510,7 @@
       "application_number": "19237392",
       "title": "TISSUE RETRACTOR, RETRACTION MODULES, AND ASSOCIATED METHODS",
       "filing_date": "2025-06-13",
-      "status": "Publications -- Issue Fee Payment Received",
+      "status": "Publications -- Issue Fee Payment Verified",
       "status_date": "2026-11-13",
       "patent_number": "",
       "inventor_list": "Loic Josse",
@@ -6518,6 +6518,11 @@
       "art_unit": "3773",
       "docket_number": "A0004611US05CON",
       "transactions": [
+        {
+          "event_code": "N084",
+          "description": "Issue Fee Payment Verified",
+          "event_date": "2026-11-13"
+        },
         {
           "event_code": "IFEE",
           "description": "Issue Fee Payment Received",
