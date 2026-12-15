@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-14T01:54:57.955Z",
+  "generated_at": "2026-12-15T07:40:36.604Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -4902,14 +4902,19 @@
       "application_number": "18548397",
       "title": "Device and Method for Dispensing Volatile Substances",
       "filing_date": "2023-08-30",
-      "status": "Response after Final Action Forwarded to Examiner",
-      "status_date": "2026-11-06",
+      "status": "Allowed -- Notice of Allowance Not Yet Mailed",
+      "status_date": "2026-12-14",
       "patent_number": "",
       "inventor_list": "David Dycher; Pedro Queiroz Vieira; Teruo Hishiki",
       "examiner": "YOO, REGINA M",
       "art_unit": "1758",
       "docket_number": "391891.00099",
       "transactions": [
+        {
+          "event_code": "N/=.",
+          "description": "Notice of Allowance Data Verification Completed",
+          "event_date": "2026-12-14"
+        },
         {
           "event_code": "EML_NTR",
           "description": "Email Notification",
