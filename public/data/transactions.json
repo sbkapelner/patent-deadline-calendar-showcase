@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-18T16:15:13.571Z",
+  "generated_at": "2026-12-19T15:28:27.806Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -4384,14 +4384,24 @@
       "application_number": "18249110",
       "title": "Photobioreactor, in particular for the production of microorganisms such as microalgae",
       "filing_date": "2023-04-14",
-      "status": "Publications -- Issue Fee Payment Verified",
-      "status_date": "2026-10-14",
+      "status": "Abandonment for Failure to Correct Drawings/Oath/NonPub Request",
+      "status_date": "2026-12-04",
       "patent_number": "",
       "inventor_list": "Anita Meier",
       "examiner": "KWAK, DEAN P",
       "art_unit": "1795",
       "docket_number": "391891.00095",
       "transactions": [
+        {
+          "event_code": "MABN7",
+          "description": "Mail Abandonment for Failure to Correct Drawings/Oath",
+          "event_date": "2026-12-18"
+        },
+        {
+          "event_code": "ABN7",
+          "description": "Abandonment for Failure to Correct Drawings/Oath/NonPub Request",
+          "event_date": "2026-12-04"
+        },
         {
           "event_code": "N084",
           "description": "Issue Fee Payment Verified",
