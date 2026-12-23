@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-22T17:33:44.657Z",
+  "generated_at": "2026-12-23T17:17:11.081Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -4638,14 +4638,29 @@
       "application_number": "18356666",
       "title": "Mannequin Head Holder",
       "filing_date": "2023-07-21",
-      "status": "Non Final Action Mailed",
-      "status_date": "2026-04-23",
+      "status": "Abandoned  --  Failure to Respond to an Office Action",
+      "status_date": "2026-12-22",
       "patent_number": "",
       "inventor_list": "Marvin Johnson; Chris Cobas",
       "examiner": "GARFT, CHRISTOPHER",
       "art_unit": "3632",
       "docket_number": "392333.00002",
       "transactions": [
+        {
+          "event_code": "EML_NTR",
+          "description": "Email Notification",
+          "event_date": "2026-12-23"
+        },
+        {
+          "event_code": "MABN2",
+          "description": "Mail Abandonment for Failure to Respond to Office Action",
+          "event_date": "2026-12-23"
+        },
+        {
+          "event_code": "ABN2",
+          "description": "Aband. for Failure to Respond to O. A.",
+          "event_date": "2026-12-22"
+        },
         {
           "event_code": "ELC_RVW",
           "description": "Electronic Review",
@@ -5166,14 +5181,19 @@
       "application_number": "18588241",
       "title": "DEVICES FOR GENERATING VOTING RECEIPTS",
       "filing_date": "2024-02-27",
-      "status": "Docketed New Case - Ready for Examination",
-      "status_date": "2026-06-18",
+      "status": "Non Final Action Counted, Not Yet Mailed",
+      "status_date": "2026-12-22",
       "patent_number": "",
       "inventor_list": "Stephen B. Maguire; Paul S. Maguire",
       "examiner": "ANDREI, RADU",
       "art_unit": "3697",
       "docket_number": "040526.20601",
       "transactions": [
+        {
+          "event_code": "CTNF",
+          "description": "Non-Final Rejection",
+          "event_date": "2026-12-22"
+        },
         {
           "event_code": "FWDX",
           "description": "Date Forwarded to Examiner",
@@ -6553,6 +6573,16 @@
       "art_unit": "3773",
       "docket_number": "A0004611US05CON",
       "transactions": [
+        {
+          "event_code": "D1935",
+          "description": "Dispatch to FDC",
+          "event_date": "2026-12-22"
+        },
+        {
+          "event_code": "PILS",
+          "description": "Application Is Considered Ready for Issue",
+          "event_date": "2026-12-22"
+        },
         {
           "event_code": "N084",
           "description": "Issue Fee Payment Verified",
