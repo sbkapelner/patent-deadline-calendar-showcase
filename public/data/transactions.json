@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-23T17:17:11.081Z",
+  "generated_at": "2026-12-24T17:15:58.866Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -6366,14 +6366,19 @@
       "application_number": "19050710",
       "title": "NEUROMONITORING DILATORS, PROBES, AND CANNULATED BLADES FOR MODULAR TISSUE RETRACTOR",
       "filing_date": "2025-02-11",
-      "status": "Response to Non-Final Office Action Entered and Forwarded to Examiner",
-      "status_date": "2026-12-08",
+      "status": "Allowed -- Notice of Allowance Not Yet Mailed",
+      "status_date": "2026-12-23",
       "patent_number": "",
       "inventor_list": "Loic Josse; Rodney R. Ballard",
       "examiner": "WAGGLE, JR, LARRY E",
       "art_unit": "3775",
       "docket_number": "A0012376US02",
       "transactions": [
+        {
+          "event_code": "N/=.",
+          "description": "Notice of Allowance Data Verification Completed",
+          "event_date": "2026-12-23"
+        },
         {
           "event_code": "FWDX",
           "description": "Date Forwarded to Examiner",
