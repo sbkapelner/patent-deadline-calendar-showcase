@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-25T17:14:37.403Z",
+  "generated_at": "2026-12-26T16:25:00.675Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -7033,14 +7033,24 @@
       "application_number": "19299985",
       "title": "EXPANDABLE SPINAL IMPLANT SYSTEM AND METHOD OF USING SAME",
       "filing_date": "2025-08-14",
-      "status": "Non Final Action Mailed",
-      "status_date": "2026-09-18",
+      "status": "Response to Non-Final Office Action Entered and Forwarded to Examiner",
+      "status_date": "2026-12-15",
       "patent_number": "",
       "inventor_list": "Charles Branch; Charles Fisher; Mladen Djurasovic; Marcel Dvorak; Sigurd H. Berven; Anthony J. Melkent; Jonathan M. Dewey; Keith E. Miller; Adriaan J. Kuyler",
       "examiner": "BECCIA, CHRISTOPHER J",
       "art_unit": "3775",
       "docket_number": "C00013460US03CON",
       "transactions": [
+        {
+          "event_code": "FWDX",
+          "description": "Date Forwarded to Examiner",
+          "event_date": "2026-12-25"
+        },
+        {
+          "event_code": "A...",
+          "description": "Response after Non-Final Action",
+          "event_date": "2026-12-15"
+        },
         {
           "event_code": "ELC_RVW",
           "description": "Electronic Review",
