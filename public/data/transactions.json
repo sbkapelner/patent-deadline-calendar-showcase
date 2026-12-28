@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-27T16:58:10.177Z",
+  "generated_at": "2026-12-28T20:49:50.836Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -5181,14 +5181,24 @@
       "application_number": "18588241",
       "title": "DEVICES FOR GENERATING VOTING RECEIPTS",
       "filing_date": "2024-02-27",
-      "status": "Non Final Action Counted, Not Yet Mailed",
-      "status_date": "2026-12-22",
+      "status": "Non Final Action Mailed",
+      "status_date": "2026-12-28",
       "patent_number": "",
       "inventor_list": "Stephen B. Maguire; Paul S. Maguire",
       "examiner": "ANDREI, RADU",
       "art_unit": "3697",
       "docket_number": "040526.20601",
       "transactions": [
+        {
+          "event_code": "EML_NTF",
+          "description": "Email Notification",
+          "event_date": "2026-12-28"
+        },
+        {
+          "event_code": "MCTNF",
+          "description": "Mail Non-Final Rejection",
+          "event_date": "2026-12-28"
+        },
         {
           "event_code": "CTNF",
           "description": "Non-Final Rejection",
@@ -6366,14 +6376,19 @@
       "application_number": "19050710",
       "title": "NEUROMONITORING DILATORS, PROBES, AND CANNULATED BLADES FOR MODULAR TISSUE RETRACTOR",
       "filing_date": "2025-02-11",
-      "status": "Allowed -- Notice of Allowance Not Yet Mailed",
-      "status_date": "2026-12-23",
+      "status": "Notice of Allowance Mailed -- Application Received in Office of Publications",
+      "status_date": "2026-12-28",
       "patent_number": "",
       "inventor_list": "Loic Josse; Rodney R. Ballard",
       "examiner": "WAGGLE, JR, LARRY E",
       "art_unit": "3794",
       "docket_number": "A0012376US02",
       "transactions": [
+        {
+          "event_code": "MN/=.",
+          "description": "Mail Notice of Allowance",
+          "event_date": "2026-12-28"
+        },
         {
           "event_code": "N/=.",
           "description": "Notice of Allowance Data Verification Completed",
