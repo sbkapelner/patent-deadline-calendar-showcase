@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-28T20:49:50.836Z",
+  "generated_at": "2026-12-29T18:00:26.362Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -5189,6 +5189,11 @@
       "art_unit": "3697",
       "docket_number": "040526.20601",
       "transactions": [
+        {
+          "event_code": "ELC_RVW",
+          "description": "Electronic Review",
+          "event_date": "2026-12-28"
+        },
         {
           "event_code": "EML_NTF",
           "description": "Email Notification",
