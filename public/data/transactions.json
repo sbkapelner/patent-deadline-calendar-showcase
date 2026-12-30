@@ -1,6 +1,6 @@
 {
   "organization_name": "Sarah Kapelner",
-  "generated_at": "2026-12-29T18:00:26.362Z",
+  "generated_at": "2026-12-30T22:30:50.262Z",
   "data_mode": "live",
   "source": "USPTO Open Data Portal",
   "applications": [
@@ -6590,14 +6590,24 @@
       "application_number": "19237392",
       "title": "TISSUE RETRACTOR, RETRACTION MODULES, AND ASSOCIATED METHODS",
       "filing_date": "2025-06-13",
-      "status": "Publications -- Issue Fee Payment Verified",
-      "status_date": "2026-11-13",
+      "status": "Patented Case",
+      "status_date": "2026-12-30",
       "patent_number": "",
       "inventor_list": "Loic Josse",
       "examiner": "NEGRELLIRODRIGUEZ, CHRISTINA",
       "art_unit": "3773",
       "docket_number": "A0004611US05CON",
       "transactions": [
+        {
+          "event_code": "EML_NTR",
+          "description": "Email Notification",
+          "event_date": "2026-12-30"
+        },
+        {
+          "event_code": "WPIR",
+          "description": "Issue Notification Mailed",
+          "event_date": "2026-12-30"
+        },
         {
           "event_code": "D1935",
           "description": "Dispatch to FDC",
